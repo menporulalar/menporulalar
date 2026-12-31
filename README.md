@@ -22,8 +22,8 @@
 Since December 2025 I've worked independently as a Principal AI Architect. I design, build, and run AI-native products end to end. I also lead an intern team on an AI/ML project that covers model training and LLM applications. Everything I build starts from a spec: requirements, then tasks, then tests, each traceable to the one before.
 
 - 🔭 Building **[SkillsHome](https://skillshome.me)**, an AI-powered Living Professional Identity platform (beta). My profile: **[profile.skillshome.me/janakiraman](https://profile.skillshome.me/janakiraman)**
-- 🧪 Leading an intern team at **[InternFactory](https://internfactory.in)** on an AI/ML project, using spec-driven development
-- 🌱 Working on agentic pipelines, multi-provider LLM routing, embedding-based retrieval, MCP, and LLM cost control
+- 🧪 Leading an intern team at **[InternFactory](https://internfactory.in)**, and building its software factory: agents that turn a project topic into a verified project bundle
+- 🌱 Working on agentic pipelines, agent evaluation and guardrails, multi-provider LLM routing, embedding-based retrieval, MCP, and LLM cost control
 - ✍️ Writing about spec-driven development and professional identity in the AI era
 - 💬 Ask me about engineering leadership, AI adoption in engineering orgs, or agentic architecture
 
@@ -48,6 +48,7 @@ Since December 2025 I've worked independently as a Principal AI Architect. I des
 <p>
   <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" />
   <img src="https://img.shields.io/badge/Kiro-black?style=flat-square" />
+  <img src="https://img.shields.io/badge/Google%20ADK-4285F4?style=flat-square&logo=google&logoColor=white" />
   <img src="https://img.shields.io/badge/Ollama-black?style=flat-square&logo=ollama&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenRouter-black?style=flat-square" />
@@ -66,6 +67,7 @@ Since December 2025 I've worked independently as a Principal AI Architect. I des
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
   <img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" />
 </p>
@@ -108,7 +110,7 @@ Since December 2025 I've worked independently as a Principal AI Architect. I des
 | **[SkillsHome](https://skillshome.me)** · beta | AI-powered Living Professional Identity platform. Agentic ingestion pipeline (parsing → skill extraction → classification → scoring → enrichment), multi-provider LLM routing, RAG recruiter chat with streaming, and JD matching by embedding similarity in Qdrant. Also a Tauri desktop app with a local-model/BYOK sidecar and MCP client, plus a knowledge-graph microservice (ESCO-shaped taxonomy, OAuth 2.1 API). Built spec-first: 9 module specs, 81 requirements, 263 tasks, 476 traceable tests. | Next.js 16 · React 19 · PostgreSQL/Prisma · Redis · BullMQ · MinIO · Qdrant · Docker · Tauri |
 | **Formento** | Agentic provisioning system for form-heavy apps. A six-phase pipeline (Intent → Schema & Workflow → UI Scaffold → Backend & Data → Integration → Deploy) with a human-in-the-loop gate at every phase. Conversational, template, and reverse-engineering entry modes all compile to one Spec IR. | Next.js · shadcn/ui · PostgreSQL/Prisma · Redis · BullMQ · Docker |
 | **ThinkAI.Social** | Invite-only knowledge-graph platform for AI discussion, with ThinkBot, a RAG co-pilot that routes each task to a suitable model. Cost controls designed in from the start: >60% prompt-cache-hit target, daily spend circuit breaker, per-feature rate limits. | Next.js · Express · Neo4j Aura · Supabase/pgvector · Claude · Gemini · Whisper |
-| **InternFactory** | Leading an intern team on an AI/ML project that covers model training and LLM applications, run spec-first. | Spec-driven development |
+| **[InternFactory](https://internfactory.in)** | A software factory for student AI/ML projects. Worker agents and read-only checker agents turn a topic into review documents, executed notebooks and a demo app. Metrics come only from executed notebooks, references must resolve to a real DOI or URL, and a verifier gates every bundle. Now building the next engine version, which adds an evaluation mode and a learning library. I also lead the intern team. | Python · Claude Code plugin · Google ADK · Pydantic · uv · Docker |
 | **SpecVault** | Spec-driven development platform with a six-agent AI pipeline (SpecGen → SpecReview → CodeGen → TestGen → ImpactAnalysis → Orchestrator). Includes checkout locking, versioned approvals, RBAC, and audit trails. | Next.js 14 · TypeScript · DynamoDB · S3 · AWS CDK (5 stacks) · LocalStack |
 | **Classer & Ignite24x7** | AI pipeline that converts PowerPoint decks into SCORM 1.2 packages for Moodle. Claude authoring skills cut production of a 20-lesson course from weeks to hours. Deployed twice, the second time at [ignite24x7.com](https://ignite24x7.com). | Python · python-pptx · SCORM 1.2 · AWS EC2 · Moodle |
 
